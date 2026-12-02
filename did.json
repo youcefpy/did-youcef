@@ -1,4 +1,25 @@
 {
-  "@context": "https://www.w3.org/ns/did/v1",
+  "@context": [
+  "https://www.w3.org/ns/did/v1",
+  "https://w3id.org/security/suites/jws-2020/v1"
+]
   "id": "did:web:raw.githubusercontent.com:youcefpy:did-youcef:main"
+  "verificationMethod": [
+      {
+        "id": "did:web:raw.githubusercontent.com:youcefpy:did-youcef:main#key-1",
+        "type": "JsonWebKey2020",
+        "controller": "did:web:raw.githubusercontent.com:youcefpy:did-youcef:main",
+        "publicKeyJwk": { 
+            "alg": "RS256",
+            "e": "AQAB",
+            "kty": "RSA",
+            "n": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6Y6dyPRjTXqI8/FlN436/W32pzVpQs9Pl/t/lmsI9jhNH8Q2yWM7hDKDYmPtuvdDrOArd9Ve26ToL84HKjNkYIzdZv3vVse3U1/36Ky2D0B7amrzz811PRhxH+1IRzU7W0Ah3m2/13MYyt/51ZgtrDAfSyTENqMcd/n2gK5/oKixvtgfix8Q4/X8U9yig1ijg+mISQ2C8Tq1fgoBogDSaDiOrGmx6nm4TvhfkuDSLnhmiYG5pNvWfKfaCSDCWNH/VX1EyxREOf5v+3kE2EO4VOBkHDBumRiqc+JFDL+4Q2zvjpaHKru60ZHqGv0AFF6NkglIY46CN9R1EGYQjQDIzwIDAQAB",
+            "kid": "did:web:raw.githubcontent.com:youcefpy:did-youcef:main#key-1",
+        }
+      }
+  ]
+  "assertionMethod": [
+        "did:web:raw.githubusercontent.com:youcefpy:did-youcef:refs:heads:main#key-1"
+    ]
+  
 }
